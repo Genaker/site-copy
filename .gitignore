@@ -1,2 +1,11 @@
 # Test output
 test_output/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Node modules
+node_modules/
