@@ -1,0 +1,26 @@
+{
+  "name": "copy-tool-server",
+  "version": "1.0.0",
+  "description": "Fast Node.js HTTP server for copy-tool",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "serve": "node server.js --port 8000 --dir ./test_output/web",
+    "serve-dev": "node server.js --port 8000 --dir ./test_output/web --dev"
+  },
+  "bin": {
+    "copy-tool-server": "./server.js"
+  },
+  "keywords": [
+    "http-server",
+    "static-server",
+    "live-reload"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "chokidar": "^3.5.3"
+  }
+}
+
+

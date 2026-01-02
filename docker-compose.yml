@@ -1,0 +1,17 @@
+version: '3.8'
+
+services:
+  copy-tool:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    environment:
+      - CLOUDFLARE_API_TOKEN=${CLOUDFLARE_API_TOKEN:-}
+    volumes:
+      - ./out:/app/out
+      - ./processors:/app/processors
+    command: python copy_tool.py
+
+
+
+
